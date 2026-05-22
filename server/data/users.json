@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "fio": "Администратор Сайта",
+    "login": "admin",
+    "email": "admin@groomroom.local",
+    "passwordHash": "grooming",
+    "role": "admin"
+  },
+  {
+    "id": 1778230685731,
+    "fio": "Зосим",
+    "login": "popakaka",
+    "email": "jkisy@mail.ru",
+    "passwordHash": "$2a$10$x4/OlN14w94cHlx/tVAA/umAmAU.8sX94j2D8Vxm2PNyo/5XdEsqW",
+    "role": "user"
+  },
+  {
+    "id": 1779429435332,
+    "fio": "Зосим",
+    "login": "Zos",
+    "email": "123@mail.ru",
+    "passwordHash": "$2a$10$PE.up3KkP18vlvRq0Ir/3O2yfzVmblObq5z6OYSwR5F5aqR1wzLoa",
+    "role": "user"
+  }
+]

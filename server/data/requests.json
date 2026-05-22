@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "petName": "Луна",
+    "photo": "/uploads/luna-result.jpg",
+    "resultPhoto": "/uploads/luna-result.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "petName": "Арчи",
+    "photo": "/uploads/archie-result.jpg",
+    "resultPhoto": "/uploads/archie-result.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T08:01:00.000Z"
+  },
+  {
+    "id": 3,
+    "userId": 1,
+    "petName": "Молли",
+    "photo": "/uploads/molly-result.jpg",
+    "resultPhoto": "/uploads/molly-result.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T08:02:00.000Z"
+  },
+  {
+    "id": 4,
+    "userId": 1,
+    "petName": "Бакс",
+    "photo": "/uploads/baks-result.jpg",
+    "resultPhoto": "/uploads/baks-result.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T08:03:00.000Z"
+  },
+  {
+    "id": 1778230739994,
+    "userId": 1778230685731,
+    "petName": "Андрей",
+    "photo": "/uploads/1778230739992-608706543.jpg",
+    "resultPhoto": "/uploads/1778230977913-468902987.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T08:58:59.994Z"
+  },
+  {
+    "id": 1778231067363,
+    "userId": 1778230685731,
+    "petName": "Игорь",
+    "photo": "/uploads/1778231067362-750837395.jpg",
+    "resultPhoto": "/uploads/1778231272835-563950477.jpg",
+    "status": "Услуга оказана",
+    "createdAt": "2026-05-08T09:04:27.363Z"
+  }
+]
